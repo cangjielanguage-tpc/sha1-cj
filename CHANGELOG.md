@@ -1,37 +1,7 @@
-# [版本号(例如：0.0.2)]
+**##** **0.0.1**
 
-## Feature
+- 🚀 支持字符串输入的SHA-1哈希计算
 
-+ Feature1
-+ Feature2
+- 💪 支持增量更新，可以分多次输入数据
 
-## Bugfix
-
-+ Bugfix1
-+ Bugfix2
-
-## Remove
-
-+ Remove interface/API1
-+ Remove interface/API2
-+ Remove interface/API3
-
-<br>
-
-# [版本号(例如：0.0.1)]
-
-## Feature
-
-+ Feature1
-+ Feature2
-
-## Bugfix
-
-+ Bugfix1
-+ Bugfix2
-
-## Remove
-
-+ Remove interface/API1
-+ Remove interface/API2
-+ Remove interface/API3
+- 🌍 支持多种输出格式：十六进制字符串、字节数组、ArrayBuffer

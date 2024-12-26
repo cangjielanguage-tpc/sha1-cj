@@ -48,4 +48,5 @@ public class sha1_test {
         let str = sha1.toString()
         @Assert(str, "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d")
     }
+
 }

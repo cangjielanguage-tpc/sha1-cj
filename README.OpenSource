@@ -1,11 +1,11 @@
 [
     {
-        "Name": " xxx",
-        "License": " Apache License ",
-        "License File": " LICENSE ",
-        "Version Number": " v2.0 ",
-        "Owner": "xxx"
-        "Upstream URL": "https://github.com/xxx",
-        "Description": " xxx."
+        "Name": " sha1-cj",
+        "License": " MIT ",
+        "License File": "LICENSE-MIT",
+        "Version Number": "0.6.0 ",
+        "Owner": "emn178"
+        "Upstream URL": "https://github.com/emn178/js-sha1",
+        "Description": " A simple SHA1 hash function for Cangjie supports UTF-8 encoding."
     }
 ]
