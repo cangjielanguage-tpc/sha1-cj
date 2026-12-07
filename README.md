@@ -6,7 +6,7 @@
 <p align="center">
 <img alt="" src="https://img.shields.io/badge/release-v1.0.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/build-pass-brightgreen" style="display: inline-block;" />
-<img alt="" src="https://img.shields.io/badge/cjc-v0.57.3-brightgreen" style="display: inline-block;" />
+<img alt="" src="https://img.shields.io/badge/cjc-v1.2.0-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/cjcov-85.7%25-brightgreen" style="display: inline-block;" />
 <img alt="" src="https://img.shields.io/badge/project-open-brightgreen" style="display: inline-block;" />
 </p>
@@ -32,7 +32,8 @@ sha1是一个用于计算SHA-1哈希值的组件。SHA-1是一种密码散列函
 ├── src
 │   └── sha1.cj
 └── test
-    └── sha1_test.cj
+    └── LLT
+        └── sha1_test.cj
 ```
 
 ### 接口说明
